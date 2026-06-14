@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عطار بانو - فروشگاه محصولات طبیعی و گیاهی</title>
+<link href="/Attar-Bano Logo.webp" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-left">
+    <span>📞 ۰۹۱۲۳۴۵۶۷۸۹</span>
+    <span>📧 info@attar-banoo.com</span>
+  </div>
+  <div class="topbar-right">
+    <span>🚚 ارسال رایگان برای خرید بالای ۲۰۰ هزار تومان</span>
+    <a href="#">ورود</a>
+    <a href="#">ثبت‌نام</a>
+  </div>
+</div>
+
+<header>
+  <div class="header-inner">
+    <a href="#" class="logo">
+      <img src="/Attar-Bano Logo.webp" alt="عطار بانو">
+      <span class="logo-text">عطار بانو</span>
+    </a>
+    <div class="search-bar">
+      <input type="text" placeholder="جستجوی محصول...">
+      <button>🔍</button>
+    </div>
+    <div class="header-actions">
+      <a href="#" class="action-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        علاقه‌مندی
+      </a>
+      <a href="#" class="action-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        حساب کاربری
+      </a>
+      <a href="#" class="cart-btn">
+        🛒 سبد خرید
+        <span class="badge">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<nav id="main-nav">
+  <button class="nav-toggle" onclick="toggleNav()" id="nav-toggle-btn">☰ منو</button>
+  <div class="nav-inner">
+    <a href="#" class="nav-item active">🏠 صفحه اصلی</a>
+    <a href="#" class="nav-item">🌿 فروشگاه</a>
+    <a href="#" class="nav-item">⚖️ تناسب اندام</a>
+    <a href="#" class="nav-item">✨ پوست و مو</a>
+    <a href="#" class="nav-item">💊 مکمل‌های غذایی</a>
+    <a href="#" class="nav-item">🌸 محصولات گیاهی</a>
+    <a href="#" class="nav-item">📖 مجله آنلاین</a>
+    <a href="#" class="nav-item">📞 تماس با ما</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-slide hero-slide-1 active" id="slide0">
+    <div class="hero-pattern"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">🌿 محصولات ۱۰۰٪ طبیعی</div>
+        <h1 class="hero-title">طبیعت را<br>تجربه کنید</h1>
+        <p class="hero-subtitle">بهترین محصولات گیاهی و ارگانیک با ضمانت اصالت کالا<br>مستقیم از طبیعت به دست شما</p>
+        <div class="hero-btns">
+          <a href="#" class="btn-primary">مشاهده محصولات</a>
+          <a href="#" class="btn-outline">درباره ما</a>
+        </div>
+      </div>
+      <div class="hero-image-area">🌿</div>
+    </div>
+  </div>
+  <div class="hero-slide hero-slide-2" id="slide1">
+    <div class="hero-pattern"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">🔥 پرفروش‌ترین‌ها</div>
+        <h1 class="hero-title">تناسب اندام<br>با گیاهان</h1>
+        <p class="hero-subtitle">مجموعه کامل محصولات لاغری و چاقی بر پایه گیاهان طبیعی<br>بدون عارضه جانبی</p>
+        <div class="hero-btns">
+          <a href="#" class="btn-primary">خرید قرص لاغری</a>
+          <a href="#" class="btn-outline">مشاهده همه</a>
+        </div>
+      </div>
+      <div class="hero-image-area">⚖️</div>
+    </div>
+  </div>
+  <div class="hero-slide hero-slide-3" id="slide2">
+    <div class="hero-pattern"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">✨ مراقبت از پوست</div>
+        <h1 class="hero-title">پوستی درخشان<br>با هربال کر</h1>
+        <p class="hero-subtitle">محصولات پوست و مو با فرمول کاملاً گیاهی<br>ارسال رایگان به سراسر کشور</p>
+        <div class="hero-btns">
+          <a href="#" class="btn-primary">مشاهده و خرید</a>
+          <a href="#" class="btn-outline">راهنمای انتخاب</a>
+        </div>
+      </div>
+      <div class="hero-image-area">🌸</div>
+    </div>
+  </div>
+  <div class="hero-dots">
+    <button class="dot active" onclick="goSlide(0)"></button>
+    <button class="dot" onclick="goSlide(1)"></button>
+    <button class="dot" onclick="goSlide(2)"></button>
+  </div>
+</div>
+
+<div class="trust-strip">
+  <div class="trust-inner">
+    <div class="trust-item">
+      <div class="trust-icon">🚚</div>
+      <div>
+        <div class="trust-title">ارسال رایگان</div>
+        <div class="trust-desc">برای خرید بالای ۲۰۰ هزار تومان</div>
+      </div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">✅</div>
+      <div>
+        <div class="trust-title">ضمانت اصل بودن</div>
+        <div class="trust-desc">تمامی محصولات دارای گواهی سلامت</div>
+      </div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">🔄</div>
+      <div>
+        <div class="trust-title">۷ روز ضمانت بازگشت</div>
+        <div class="trust-desc">بازگشت بدون قید و شرط کالا</div>
+      </div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">💬</div>
+      <div>
+        <div class="trust-title">پشتیبانی آنلاین</div>
+        <div class="trust-desc">همه روزه در خدمت شما هستیم</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="categories-bg">
+  <div class="section">
+    <div class="section-header scroll-reveal">
+      <div class="section-eyebrow">دسته‌بندی محصولات</div>
+      <h2 class="section-title">محصولات ما را کشف کنید</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="categories-grid scroll-reveal">
+      <a href="#" class="cat-card">
+        <div class="cat-icon">⚖️</div>
+        <div class="cat-name">تناسب اندام</div>
+        <div class="cat-count">۴۲ محصول</div>
+      </a>
+      <a href="#" class="cat-card">
+        <div class="cat-icon">✨</div>
+        <div class="cat-name">پوست و مو</div>
+        <div class="cat-count">۳۵ محصول</div>
+      </a>
+      <a href="#" class="cat-card">
+        <div class="cat-icon">💊</div>
+        <div class="cat-name">مکمل‌های غذایی</div>
+        <div class="cat-count">۲۸ محصول</div>
+      </a>
+      <a href="#" class="cat-card">
+        <div class="cat-icon">🌸</div>
+        <div class="cat-name">محصولات گیاهی</div>
+        <div class="cat-count">۵۱ محصول</div>
+      </a>
+      <a href="#" class="cat-card">
+        <div class="cat-icon">❤️</div>
+        <div class="cat-name">سلامت عمومی</div>
+        <div class="cat-count">۱۹ محصول</div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header scroll-reveal">
+    <div class="section-eyebrow">محصولات پرفروش</div>
+    <h2 class="section-title">بهترین انتخاب‌های مشتریان ما</h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="products-grid scroll-reveal">
+
+    <div class="product-card">
+      <span class="product-badge">پرفروش</span>
+      <div class="product-img">
+        🫙
+        <div class="product-img-overlay">
+          <button class="overlay-btn" title="افزودن به علاقه‌مندی">♡</button>
+          <button class="overlay-btn" title="مشاهده سریع">👁</button>
+        </div>
+      </div>
+      <div class="product-body">
+        <div class="product-name">پودر لاغری گیاهی اپل اسلیم ۳۰۰ گرم</div>
+        <div class="stars">★★★★★ <span style="color:var(--text-light);font-size:12px">(۱۲۴)</span></div>
+        <div class="price-row">
+          <span class="price">۹۸۹،۰۰۰ تومان</span>
+        </div>
+        <button class="add-to-cart">افزودن به سبد خرید</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <span class="product-badge sale">-۱۰٪</span>
+      <div class="product-img">
+        🌿
+        <div class="product-img-overlay">
+          <button class="overlay-btn" title="افزودن به علاقه‌مندی">♡</button>
+          <button class="overlay-btn" title="مشاهده سریع">👁</button>
+        </div>
+      </div>
+      <div class="product-body">
+        <div class="product-name">قرص لاغری چیاسید ۵۰۰ میلی‌گرم – ۳۰ عدد</div>
+        <div class="stars">★★★★★ <span style="color:var(--text-light);font-size:12px">(۸۷)</span></div>
+        <div class="price-row">
+          <span class="price">۸۷۵،۰۰۰ تومان</span>
+          <span class="price-old">۹۷۵،۰۰۰</span>
+        </div>
+        <button class="add-to-cart">افزودن به سبد خرید</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <span class="product-badge">جدید</span>
+      <div class="product-img">
+        💆
+        <div class="product-img-overlay">
+          <button class="overlay-btn" title="افزودن به علاقه‌مندی">♡</button>
+          <button class="overlay-btn" title="مشاهده سریع">👁</button>
+        </div>
+      </div>
+      <div class="product-body">
+        <div class="product-name">شامپو ضد ریزش مو هربال کر ۱۰۰٪ گیاهی</div>
+        <div class="stars">★★★★★ <span style="color:var(--text-light);font-size:12px">(۲۱۰)</span></div>
+        <div class="price-row">
+          <span class="price">۴۹۰،۰۰۰ تومان</span>
+        </div>
+        <button class="add-to-cart">افزودن به سبد خرید</button>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <span class="product-badge sale">-۱۸٪</span>
+      <div class="product-img">
+        💎
+        <div class="product-img-overlay">
+          <button class="overlay-btn" title="افزودن به علاقه‌مندی">♡</button>
+          <button class="overlay-btn" title="مشاهده سریع">👁</button>
+        </div>
+      </div>
+      <div class="product-body">
+        <div class="product-name">قرص لاغری دیاموند ۳۲ عددی – Diamond Slim</div>
+        <div class="stars">★★★★☆ <span style="color:var(--text-light);font-size:12px">(۶۳)</span></div>
+        <div class="price-row">
+          <span class="price">۹۸۹،۰۰۰ تومان</span>
+          <span class="price-old">۱،۲۰۰،۰۰۰</span>
+        </div>
+        <button class="add-to-cart">افزودن به سبد خرید</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="banner-section scroll-reveal">
+  <div class="banner">
+    <div class="banner-text">
+      <div class="banner-label">🎁 پیشنهاد ویژه این هفته</div>
+      <div class="banner-title">پک کامل مراقبت<br>از پوست و مو</div>
+      <div class="banner-desc">ترکیب ماسک گیاهی + شامپو ضد ریزش + کرم آبرسان<br>با ۳۰٪ تخفیف ویژه</div>
+      <a href="#" class="btn-primary">همین حالا بخرید</a>
+    </div>
+    <div class="banner-emoji">🧴</div>
+  </div>
+</div>
+
+<div class="categories-bg">
+  <div class="section">
+    <div class="section-header scroll-reveal">
+      <div class="section-eyebrow">تازه‌ترین‌ها</div>
+      <h2 class="section-title">محصولات جدید عطار بانو</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="products-grid scroll-reveal">
+
+      <div class="product-card">
+        <div class="product-img">
+          🌼
+          <div class="product-img-overlay">
+            <button class="overlay-btn">♡</button>
+            <button class="overlay-btn">👁</button>
+          </div>
+        </div>
+        <div class="product-body">
+          <div class="product-name">کرم آبرسان ایباگ شیر گاو ۸۰ گرم</div>
+          <div class="stars">★★★★☆ <span style="color:var(--text-light);font-size:12px">(۴۵)</span></div>
+          <div class="price-row"><span class="price">۱۳۹،۰۰۰ تومان</span></div>
+          <button class="add-to-cart">افزودن به سبد خرید</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <span class="product-badge sale">-۳۰٪</span>
+        <div class="product-img">
+          💊
+          <div class="product-img-overlay">
+            <button class="overlay-btn">♡</button>
+            <button class="overlay-btn">👁</button>
+          </div>
+        </div>
+        <div class="product-body">
+          <div class="product-name">ویتامین E-400 Dry نو فودز – ۶۰ عدد</div>
+          <div class="stars">★★★★★ <span style="color:var(--text-light);font-size:12px">(۳۸)</span></div>
+          <div class="price-row">
+            <span class="price">۳۴۹،۰۰۰ تومان</span>
+            <span class="price-old">۵۰۰،۰۰۰</span>
+          </div>
+          <button class="add-to-cart">افزودن به سبد خرید</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          🐴
+          <div class="product-img-overlay">
+            <button class="overlay-btn">♡</button>
+            <button class="overlay-btn">👁</button>
+          </div>
+        </div>
+        <div class="product-body">
+          <div class="product-name">ژل ضد درد کرویترهف بالم اسب ۲۵۰ میلی‌لیتر</div>
+          <div class="stars">★★★★☆ <span style="color:var(--text-light);font-size:12px">(۲۹)</span></div>
+          <div class="price-row"><span class="price">۳۹۹،۰۰۰ تومان</span></div>
+          <button class="add-to-cart">افزودن به سبد خرید</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <span class="product-badge sale">-۶٪</span>
+        <div class="product-img">
+          🎭
+          <div class="product-img-overlay">
+            <button class="overlay-btn">♡</button>
+            <button class="overlay-btn">👁</button>
+          </div>
+        </div>
+        <div class="product-body">
+          <div class="product-name">پک کامل ماسک گیاهی هربال کر ۱۲ عددی</div>
+          <div class="stars">★★★★★ <span style="color:var(--text-light);font-size:12px">(۷۲)</span></div>
+          <div class="price-row">
+            <span class="price">۶۵۹،۰۰۰ تومان</span>
+            <span class="price-old">۷۰۰،۰۰۰</span>
+          </div>
+          <button class="add-to-cart">افزودن به سبد خرید</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="blog-bg">
+  <div class="section">
+    <div class="section-header scroll-reveal">
+      <div class="section-eyebrow">مجله آنلاین عطار بانو</div>
+      <h2 class="section-title">جدیدترین مطالب سلامت</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="blog-grid scroll-reveal">
+      <a href="#" class="blog-card">
+        <div class="blog-img">🥗</div>
+        <div class="blog-body">
+          <span class="blog-tag">تناسب اندام</span>
+          <div class="blog-title">روش‌های قطعی برای تثبیت وزن بعد از لاغری</div>
+          <div class="blog-excerpt">رسیدن به وزن ایده‌آل یک موفقیت بزرگ است، اما چالش واقعی درست از لحظه‌ای آغاز می‌شود که به هدف خود رسیده‌اید...</div>
+          <div class="blog-meta"><span>📅 ۲۸ بهمن ۱۴۰۴</span><span>👁 ۱.۲ هزار بازدید</span></div>
+        </div>
+      </a>
+      <a href="#" class="blog-card">
+        <div class="blog-img">❄️</div>
+        <div class="blog-body">
+          <span class="blog-tag">مراقبت از پوست</span>
+          <div class="blog-title">روتین پوستی زمستان برای بانوان</div>
+          <div class="blog-excerpt">در زمستان، هوای سرد و رطوبت کم می‌تواند باعث خشکی، سوزش و ترک خوردگی پوست شود. با این روتین ساده...</div>
+          <div class="blog-meta"><span>📅 ۹ دی ۱۴۰۴</span><span>👁 ۸۵۰ بازدید</span></div>
+        </div>
+      </a>
+      <a href="#" class="blog-card">
+        <div class="blog-img">🍎</div>
+        <div class="blog-body">
+          <span class="blog-tag">محصولات گیاهی</span>
+          <div class="blog-title">۶ گیاه موثر برای آب کردن چربی دور شکم و پهلو</div>
+          <div class="blog-excerpt">آیا می‌دانستید راز کاهش وزن در آشپزخانه شما مخفی شده است؟ برخی گیاهان علاوه بر مواد مغذی...</div>
+          <div class="blog-meta"><span>📅 ۲۴ آبان ۱۴۰۴</span><span>👁 ۲.۱ هزار بازدید</span></div>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">
+        <img src="/Attar-Bano Logo.webp" alt="عطار بانو">
+        <span class="footer-logo-text">عطار بانو</span>
+      </div>
+      <div class="footer-desc">عطار بانو در زمینه فروش محصولات طبیعی دارای سیب سلامت فعالیت دارد. هدف ما ایجاد فروشگاهی با محصولات کاملاً گیاهی است.</div>
+      <div class="footer-contact">
+        <span>📞 ۰۹۱۲۳۴۵۶۷۸۹</span>
+        <span>📧 info@attar-banoo.com</span>
+      </div>
+    </div>
+    <div>
+      <div class="footer-heading">دسترسی سریع</div>
+      <ul class="footer-links">
+        <li><a href="#">صفحه اصلی</a></li>
+        <li><a href="#">فروشگاه</a></li>
+        <li><a href="#">آخرین محصولات</a></li>
+        <li><a href="#">مجله آنلاین</a></li>
+        <li><a href="#">درباره ما</a></li>
+        <li><a href="#">تماس با ما</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">دسته‌بندی‌ها</div>
+      <ul class="footer-links">
+        <li><a href="#">تناسب اندام</a></li>
+        <li><a href="#">محصولات لاغری</a></li>
+        <li><a href="#">پوست و مو</a></li>
+        <li><a href="#">مکمل‌های غذایی</a></li>
+        <li><a href="#">محصولات گیاهی</a></li>
+        <li><a href="#">سلامت عمومی</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">راهنما</div>
+      <ul class="footer-links">
+        <li><a href="#">نحوه خرید</a></li>
+        <li><a href="#">شرایط بازگشت</a></li>
+        <li><a href="#">حریم خصوصی</a></li>
+        <li><a href="#">سوالات متداول</a></li>
+        <li><a href="#">پیگیری سفارش</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>تمامی حقوق این سایت برای عطار بانو محفوظ است © ۱۴۰۵</span>
+    <span>طراحی با ❤️ برای طبیعت</span>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
